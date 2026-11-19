@@ -13,7 +13,7 @@ import json
 import re
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-PATH = os.path.join(os.path.dirname(BASE_DIR), 'Historico_auditorias_retail.xlsx')
+PATH = os.path.join(os.path.dirname(BASE_DIR), '2_Datos', 'Historico_auditorias_retail.xlsx')
 
 
 def norm_name(s):
